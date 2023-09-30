@@ -10,15 +10,6 @@ This document provides a comprehensive overview of our API versioning strategy, 
 
 2. **Implement Simple and Straightforward Versioning:** To make versioning intuitive, allowing developers to grasp changes effortlessly.
 
-## Implementation Requirements
-
-1. **RSocket-based Backend:**
-   - **Routed and Type-safe Requests:** Requests are routed based on their types and are type-safe to avoid runtime errors.
-   - **Type-safe Models:** Ensures consistency and reduces errors when handling responses.
-
-2. **SDK with RSocket-based API:**
-   - **Shared Requests and Entities via Artifactory:** Provides a centralized repository for sharing requests and entities, ensuring consistency across applications.
-
 ## Versioning Strategy
 
 ### 1. Per-Request/Per-Entity Versioning
